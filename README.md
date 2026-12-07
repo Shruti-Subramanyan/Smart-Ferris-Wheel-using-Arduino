@@ -1,4 +1,4 @@
-#Smart Ferris Wheel using Arduino
+## Smart Ferris Wheel using Arduino
 
 The "Smart Ferris Wheel using Arduino" is a sensor-based automation project designed to demonstrate the working of a smart amusement ride. It uses an Arduino Uno, an ultrasonic sensor, and two MG996R servo motors to control the rotation of a Ferris Wheel.
 
@@ -6,7 +6,7 @@ The ultrasonic sensor detects objects within a predefined distance. When an obje
 
 This project demonstrates the practical application of embedded systems, ultrasonic sensing, motor control, and automation.
 
-#Components Required
+## Components Required
 ##
 | S.No. | Component | Quantity |
 |:---:|---|:---:|
@@ -18,7 +18,7 @@ This project demonstrates the practical application of embedded systems, ultraso
 | 6 | Jumper Wires | As required |
 
 ##
-#Working of the Project
+## Working of the Project
 
 1. Power Supply: The two 12V, 2A adapters provide power to the system. The buck converter steps down the voltage to a suitable level for powering the servo motors.
 
@@ -34,16 +34,9 @@ This project demonstrates the practical application of embedded systems, ultraso
 
 The process repeats continuously, allowing the Ferris Wheel to operate automatically based on object detection.
 
-# Project Objective
+## Project Objective
 
 To develop an automated Ferris Wheel model that demonstrates the integration of microcontrollers, sensors, servo motors, and power management systems in a real-world-inspired robotics application.
-
-# Applications
-
-- Robotics and automation demonstrations.
-- STEM and ATL laboratory activities.
-- Sensor-based amusement ride models.
-- Learning embedded systems and motor control.
 
 ---
 
