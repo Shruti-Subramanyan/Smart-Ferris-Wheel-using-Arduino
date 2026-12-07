@@ -8,16 +8,15 @@ This project demonstrates the practical application of embedded systems, ultraso
 
 #Components Required
 ##
-__________________________________________
-|   Component               |   Quantity  |
-|___________________________|_____________|
-| Arduino Uno               | 1           |
-| MG996R Servo Motors       | 2           |
-| HC-SR04 Ultrasonic Sensor | 1           |
-| Buck Converter            | 1           |
-| 12V, 2A Power Adapter     | 2           |
-| Jumper Wires              | As required |
--------------------------------------------
+| S.No. | Component | Quantity |
+|:---:|---|:---:|
+| 1 | Arduino Uno | 1 |
+| 2 | MG996R Servo Motors | 2 |
+| 3 | HC-SR04 Ultrasonic Sensor | 1 |
+| 4 | Buck Converter | 1 |
+| 5 | 12V, 2A Power Adapters | 2 |
+| 6 | Jumper Wires | As required |
+
 ##
 #Working of the Project
 
