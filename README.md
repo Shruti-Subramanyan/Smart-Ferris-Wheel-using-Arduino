@@ -7,7 +7,7 @@ The ultrasonic sensor detects objects within a predefined distance. When an obje
 This project demonstrates the practical application of embedded systems, ultrasonic sensing, motor control, and automation.
 
 #Components Required
-
+##
 __________________________________________
 |   Component               |   Quantity  |
 |___________________________|_____________|
@@ -18,7 +18,7 @@ __________________________________________
 | 12V, 2A Power Adapter     | 2           |
 | Jumper Wires              | As required |
 -------------------------------------------
- 
+##
 #Working of the Project
 
 1. Power Supply: The two 12V, 2A adapters provide power to the system. The buck converter steps down the voltage to a suitable level for powering the servo motors.
