@@ -1,0 +1,90 @@
+
+#include <Servo.h>
+
+Servo servo1;
+Servo servo2;
+
+#define TRIG_PIN 9
+#define ECHO_PIN 10
+
+#define SERVO1_PIN 6
+#define SERVO2_PIN 7
+
+// Servo stop calibration
+#define STOP1 90
+#define STOP2 90
+
+// Rotation speed
+#define SPEED1 120
+#define SPEED2 60
+
+int getDistance() {
+
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(3);
+
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+
+  unsigned long duration =
+    pulseIn(ECHO_PIN, HIGH, 30000);
+
+  if (duration == 0) return -1;
+
+  int distance = duration * 0.0343 / 2;
+
+  if (distance < 2 || distance > 400)
+    return -1;
+
+  return distance;
+}
+
+void stopServo() {
+  servo1.write(STOP1);
+  servo2.write(STOP2);
+}
+
+void runServo() {
+  servo1.write(SPEED1);
+  servo2.write(SPEED2);
+}
+
+void setup() {
+
+  Serial.begin(9600);
+
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+
+  servo1.attach(SERVO1_PIN);
+  servo2.attach(SERVO2_PIN);
+
+  stopServo();
+  delay(1000);
+}
+
+void loop() {
+
+  int distance = getDistance();
+
+  Serial.print("Distance: ");
+  Serial.print(distance);
+  Serial.println(" cm");
+
+  if (distance >= 2 && distance <= 15) {
+
+    Serial.println("OBJECT DETECTED - SERVO ON");
+
+    runServo();
+
+  }
+  else {
+
+    Serial.println("NO OBJECT - SERVO STOP");
+
+    stopServo();
+  }
+
+  delay(50);
+}
